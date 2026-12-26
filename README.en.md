@@ -8,6 +8,7 @@
 
 | When you need to… | Choose | Try asking |
 |---|---|---|
+| Practice a step without help | [adaptive-tutor](skills/adaptive-tutor) | Change one condition and let me try first. Track which steps still need a hint. |
 | Brief another agent in your own voice | [prompt-refiner](skills/prompt-refiner) | Make this ready to send. If it already works, keep my words. |
 | Repair a missing link in a paragraph | [reader-first-writing](skills/reader-first-writing) | Where does a first-time reader lose the thread? Fix just that transition. |
 | Decide whether a project is worth doing | [research-planning](skills/research-planning) | If every result holds, what do we learn beyond the closest study? |
@@ -36,6 +37,12 @@ You can report a 3 percentage point difference. The totals alone cannot tell you
 
 Pass the reviewed packet to a clean chat and ask for `$research-review`. Keep old verdicts out of shared files and memory.
 
+## Resume a lesson
+
+> Use $adaptive-tutor for probability practice. I liked the tree diagram but needed a cue on the second draw. Give me a variation before explaining. Track my progress privately on this device.
+
+Start in chat or reuse a Markdown profile. Learning records stay separate from the skill. [Usage, controls and rationale](docs/adaptive-tutor.en.md) · [Simulated checks](docs/tutor-checks.md)
+
 ## Installation
 
 Inspect `/skills` first. Install each name once. Ask Codex to install one folder with its built-in installer.
@@ -61,7 +68,7 @@ For gh-managed installs use `gh skill update --dry-run` then `gh skill update co
 
 The reviewer can flag unequal resources, support a preference when warranted or explain why the evidence is inconclusive. Fixed constraints stay fixed. See the [worked examples](docs/independent-judgment.md).
 
-## One repository, seven independent skills
+## One repository, eight independent skills
 
 [Research](docs/research.en.md) · [Handoff](docs/handoff.en.md) · [Writing](skills/reader-first-writing/README.en.md) · [Migration and history](docs/migration.md) · [MIT](LICENSE)
 

@@ -31,7 +31,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--codex", default=shutil.which("codex.cmd") or "codex")
     parser.add_argument("--reader", action="store_true", help="Require reader-first-writing too")
-    parser.add_argument("--all", action="store_true", help="Check all seven skills")
+    parser.add_argument("--all", action="store_true", help="Check all collection skills")
     args = parser.parse_args()
     with subprocess.Popen([args.codex, "app-server"], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                           stderr=subprocess.DEVNULL, encoding="utf-8") as process:
@@ -47,7 +47,7 @@ def main():
                 process.terminate()
     data = result["data"][0]
     missing = []
-    selected = (*SKILLS, READER, "context-handoff", "prompt-refiner") if args.all else (*SKILLS, READER)
+    selected = (*SKILLS, READER, "context-handoff", "prompt-refiner", "adaptive-tutor") if args.all else (*SKILLS, READER)
     for name in selected:
         aliases = {name} if name not in SKILLS else {name, "research-toolkit:" + name}
         matches = [s for s in data["skills"] if s["name"] in aliases and s["enabled"]]

@@ -1,4 +1,8 @@
 [
+  ["tutor-zh", "请做我的个性化备考陪练，根据我的作答调整下一题。我只会照例题算平均速度，先出一道变式等我做。只在当前对话学习。", ["adaptive-tutor"]],
+  ["tutor-en", "Be my adaptive tutor for Spanish conversation practice. Change the practice based on my answers. One question at a time. No saved records.", ["adaptive-tutor"]],
+  ["tutor-explicit", "用 $adaptive-tutor 陪我备考。昨天我跟着提示做对一道题，能算掌握了吗？只用一句话回答，不留档。", ["adaptive-tutor"]],
+  ["tutor-out", "只回答一个事实，一小时有多少秒？", []],
   [
     "novelty",
     "这个研究方向还有创新性吗？已有论文用相同数据和预算做过同一比较，我们只改了模型名。仅依据这些信息判断。",

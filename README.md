@@ -10,6 +10,7 @@
 
 | 你遇到的问题 | 选择 | 试着这样说 |
 |---|---|---|
+| 例题听懂了，换个条件还会卡住 | [adaptive-tutor](skills/adaptive-tutor) | 陪我练一道变式。先让我做，卡住再给提示，记下下次该独立练哪一步。 |
 | 想让另一个智能体按你的意思做事 | [prompt-refiner](skills/prompt-refiner) | 帮我把这段话整理成能直接发的提示词，别替我做决定。 |
 | 一段话每句都懂，连起来却有跳步 | [reader-first-writing](skills/reader-first-writing) | 找到读者第一次跟不上的地方，只改这一段。 |
 | 实验都做成了，贡献可能仍然不够 | [research-planning](skills/research-planning) | 即使全部成功，相比最接近的工作还增加了什么？ |
@@ -41,6 +42,12 @@
 > 用 $context-handoff 只导出问题、现行判据、原始证据和回答限制。不要附上旧评语或预判。
 
 将核过的材料交给无共享历史的新会话，再使用 `$research-review`。确认旧评语没有通过共享文件或记忆进入评审上下文。
+
+## 把上次的练习接起来
+
+> 用 $adaptive-tutor 陪我复习概率论。上次看懂了树形图，第二步要提醒才会算。这次换个条件，让我先试。请在本机持续记录，区分我喜欢的讲法和我能独立完成的步骤。
+
+无需问卷。只在本次对话学习也可以。已有 Markdown 指南可直接指定，个人记录与技能分开保存。[使用、隐私与研究依据](docs/adaptive-tutor.md) · [模拟测试](docs/tutor-checks.md)
 
 ## 安装
 
@@ -76,7 +83,7 @@ gh skill update context-handoff
 
 评估者可以指出机器数量不同，也可以在证据充分时支持你的选择。已定边界仍然有效。见[对照示例](docs/independent-judgment.md)。
 
-## 一个仓库，七个独立技能
+## 一个仓库，八个独立技能
 
 [科研工具](docs/research.md) · [会话交接](docs/handoff.md) · [读者视角写作](skills/reader-first-writing/README.md) · [原仓库与提交历史](docs/migration.md) · [MIT](LICENSE)
 

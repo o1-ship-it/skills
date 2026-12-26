@@ -16,7 +16,7 @@ Use one version in VERSION. Record scope and migration in CHANGELOG.md. Tag the 
 
 ## 中文说明
 
-只在本仓库修改、验证和发布。每个技能只有一份正文。提交前核对双语说明、第三方许可和隐私，做一次正向、反向与边界验证。不要向公共仓库提交私人记录。发布时从同一提交生成七项集合、单项安装包和研究插件。详见[兼容说明](docs/maintenance.md)。
+只在本仓库修改、验证和发布。每个技能只有一份正文。提交前核对双语说明、第三方许可和隐私，做一次正向、反向与边界验证。不要向公共仓库提交私人记录。发布时从同一提交生成完整集合、单项安装包和研究插件。详见[兼容说明](docs/maintenance.md)。
 
 ## Design references
 

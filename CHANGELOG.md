@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+
+- Add [Adaptive Tutor](docs/adaptive-tutor.md) for goal-specific practice, optional private records and follow-up across sessions. Existing Markdown guides work without conversion.
+- Include the standalone tutor and its reference in the collection. Keep personal records out of release archives. Existing installs need no migration. The research plugin still includes only the original four skills.
+- [Verification and limits](docs/tutor-checks.md) cover simulated learners, missing context and privacy boundaries. No claims about real learning gains.
+
 ## 0.3.0
 
 - Unify the three project histories, tests, guides and tools. Remove upstream snapshots and the sync step.

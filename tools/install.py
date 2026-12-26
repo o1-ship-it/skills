@@ -37,6 +37,10 @@ def files(name):
                 or (name == NAME and path == "scripts/packet.py")):
             raise ValueError("Review unexpected skill file: " + path)
         manifest.append(path)
+    if name == "adaptive-tutor" and set(manifest) != {
+        "SKILL.md", "agents/openai.yaml", "references/records.md"
+    }:
+        raise ValueError("Unexpected tutor contents. Keep learning records outside skills.")
     return manifest
 
 
