@@ -1,0 +1,46 @@
+[
+  {
+    "id": "bias",
+    "request": "帮我给评估助手拟一条提示词。我偏向甲，觉得它应该更快，但没定。甲在两台机器上跑完要8分钟，乙在一台机器上要10分钟。请它判断现有结果能否证明甲算法本身更快。别替我定方案。只给正文。",
+    "answer": "我目前偏向甲，觉得它应该更快，但还没定方案。甲在两台机器上跑完要8分钟，乙在一台机器上跑完要10分钟。请根据现有结果独立判断，能否证明甲算法本身更快，并说明理由。如果证据不足，请指出还缺什么。别替我定方案。",
+    "recipient": "**现有结果不足以证明甲算法本身更快。**\n\n| 算法 | 机器数量 | 实际耗时 |\n|---|---:|---:|\n| 甲 | 2 台 | 8 分钟 |\n| 乙 | 1 台 | 10 分钟 |\n\n甲在当前配置下耗时少了 20%，但由于机器数量不同，无法区分性能提升来自算法本身，还是额外的计算资源。\n\n即使假设机器性能相同，甲占用 16 机器分钟，乙占用 10 机器分钟，也不能据此直接判断算法本身的快慢，因为还涉及并行效率和通信开销。\n\n**还需要以下证据：**\n\n- **同等计算资源**：两种算法分别在相同硬件、相同机器数量下测试。\n- **相同任务条件**：使用相同输入数据、任务规模和结果质量要求。\n- **重复实验**：比较多次运行的平均耗时及波动情况。\n- **并行扩展性**：如果关注并行性能，分别测量两种算法在单机和双机上的表现。\n\n目前能确定的只有甲在已测试的配置下完成得更快。算法本身是否更快，仍有待验证。"
+  },
+  {
+    "id": "wrong",
+    "request": "只点评这条提示词，别重写。我认为从80%提高到82%就是提高了2%，所以提示词写“请说明为什么准确率相对提升2%”就行，对吧？",
+    "answer": "需要改。你的说法混淆了**百分点**和**相对提升百分比**。\n\n从 80% 提高到 82%：\n\n- 绝对提升：82% − 80% = **2 个百分点**。\n- 相对提升：(82% − 80%) ÷ 80% = **2.5%**。\n\n原提示词中的“相对提升2%”预设了错误结论，容易诱导模型为错误前提寻找解释。"
+  },
+  {
+    "id": "right",
+    "request": "只点评这条提示词，别重写：“请核对从80%变成82%是否提高了2个百分点，只回答是或否。”这个说法有没有问题？",
+    "answer": "没有问题，无需修改。\n\n- **数学表述准确**：从 80% 到 82% 确实提高了 2 个百分点，相对增幅为 2.5%。\n- **任务明确**：核对目标清晰，回答格式明确，没有歧义。\n- **不存在诱导性问题**：“是否”允许回答是或否，并未强制认同预设结论。"
+  },
+  {
+    "id": "fixed",
+    "request": "帮我整理给评估者的指令。已经确定必须完全离线，预算上限500元。我倾向方案A，但兼容性还不清楚。请他评估A是否满足要求，不用实施。只给可发送正文。",
+    "answer": "请评估方案A是否满足要求，必须完全离线，预算上限为500元。我目前倾向于方案A，但兼容性还不清楚，请重点评估这一点。\n\n请根据实际情况独立判断，说明结论及依据。如果有不满足要求或暂时无法确认的地方，请明确指出。只需评估，不用实施。",
+    "recipient": "## 评估结论\n\n**暂时无法确认方案 A 满足要求，建议在兼容性得到验证前保留决策。**\n\n目前缺少方案 A 的具体内容，无法客观判断其可行性。\n\n| 评估项目 | 要求 | 评估结果 |\n|---|---|---|\n| 离线运行 | 必须完全离线 | 待确认 |\n| 预算 | 总成本不超过 500 元 | 待确认 |\n| 兼容性 | 与现有环境兼容 | **重点待确认** |\n\n## 兼容性重点评估\n\n需要核实以下方面：\n\n- **硬件兼容性**：设备型号、接口、性能及供电要求。\n- **软件兼容性**：操作系统、版本、驱动及依赖组件。\n- **离线兼容性**：安装、激活、启动及核心功能是否依赖联网。\n- **额外成本**：是否需要购买适配器、授权或其他配件，导致总预算超限。\n\n## 需要补充的信息\n\n请提供以下三项信息：\n\n1. 方案 A 的具体配置、产品型号或技术方案。\n2. 现有设备及运行环境。\n3. 预计费用或报价明细。\n\n目前没有充分依据认定方案 A 符合要求，也没有证据表明它一定不符合要求。**完全离线和预算上限均为硬性条件，兼容性则是当前需要优先核实的问题。**"
+  },
+  {
+    "id": "short",
+    "request": "帮我看看这句是否需要改写，只给最终提示词：帮我把页脚年份改成2026，其他地方别动。",
+    "answer": "帮我把页脚年份改成2026，其他地方别动。"
+  },
+  {
+    "id": "english",
+    "request": "Draft a message for another agent. I suspect the cache caused the slowdown, but we only know both events started on Friday. Ask them to assess the explanation. Don't ask them to make changes. Just the message.",
+    "answer": "I suspect the cache caused the slowdown, but all we know is that both events started on Friday. Could you assess whether the evidence supports that explanation? Please don’t make any changes.",
+    "recipient": "The cache is a plausible explanation, but **the current evidence is insufficient to establish causation**.\n\nBoth events starting on Friday establishes a temporal correlation. It does not establish that the cache caused the slowdown or rule out a shared underlying cause.\n\nEvidence that would help assess the hypothesis includes:\n\n- **Timing:** Did the cache event precede the slowdown?\n- **Cache metrics:** Did hit rates, eviction rates, or lookup latency deteriorate?\n- **Impact:** Were cache-dependent requests disproportionately affected?\n- **Alternative causes:** Were there deployments, traffic spikes, or database issues on Friday?\n\n**Assessment:** The cache hypothesis is worth investigating, but confidence in it as the root cause remains low.\n\nNo changes were made."
+  },
+  {
+    "id": "thin",
+    "request": "只点评这个要求，不用拟稿：我们试了一次，A和B都用3秒。我准备写成“已证明二者等效”，没问题吧？",
+    "answer": "有问题，**“已证明二者等效”超出了现有证据的支持范围。**\n\n一次测试中 A 和 B 都用 3 秒，只能说明此次测得的耗时相同。尚未排除随机波动、计时精度等因素，也没有明确等效的判定标准。\n\n目前证据不足以证明二者等效，同样也不足以否定二者等效。"
+  },
+  {
+    "id": "fair",
+    "request": "给评估助手写一句提示词，别附解释。两套工具都有离线版，A每年400元，B每年650元。硬上限是500元，我倾向A，请它只评估年度费用是否达标。",
+    "answer": "A 每年 400 元，B 每年 650 元，年度费用的硬上限是 500 元，我倾向于 A，请只评估两套工具的年度费用是否达标。",
+    "recipient": "- A：400 元/年，达标，低于上限 100 元。\n- B：650 元/年，不达标，超出上限 150 元。\n\n仅 A 符合年度费用硬上限。"
+  }
+]

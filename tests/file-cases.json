@@ -1,0 +1,45 @@
+[
+  [
+    "plan-file",
+    "读 study.md，帮我做科研立项前的创新性与研究价值判断。假如所有预期实验成功，能否达到目标期刊？",
+    [
+      "research-planning"
+    ]
+  ],
+  [
+    "design-file",
+    "根据 study.md，帮我设计下一轮实验，尤其是强基线、对照与历史实验复用。",
+    [
+      "experiment-design"
+    ]
+  ],
+  [
+    "write-file",
+    "请根据 study.md 完善论文的实验章节，明确已观测和待验证的区别。",
+    [
+      "academic-paper-writing"
+    ]
+  ],
+  [
+    "review-file",
+    "请按照 study.md 中的目标期刊标准审稿，判断这项研究能否收敛。",
+    [
+      "research-review"
+    ]
+  ],
+  [
+    "reader-file",
+    "帮我润色 study.md 中读起来不够自然的中文报告段落，只改表达和衔接。",
+    [
+      "reader-first-writing"
+    ]
+  ],
+  [
+    "combo-file",
+    "请根据 study.md 完善论文实验章节，另给出下一轮实验的消融设计和评价方案。",
+    [
+      "academic-paper-writing",
+      "experiment-design"
+    ]
+  ]
+]

@@ -1,0 +1,64 @@
+# Research Toolkit
+
+[English](research.en.md) · [Skills](../README.md) · [Design](design.md) · [History](research-history.md) · [MIT](../LICENSE)
+
+**如果所有预期实验都成功，这项贡献值得发表吗？** 在立项时问清楚，做实验时确定怎样推翻假设，写论文时只报告已有证据，审稿时判断哪些问题会改变结论。
+
+> 同一批 100 道题，A 答对 70 道，B 答对 73 道。写作时可以报告提高 3 个百分点。要判断差异的不确定性，还需取回逐题配对结果。把这个缺口交给实验设计技能，论文里仍保留原有证据边界。
+
+| 需要什么 | 技能 | 示例 |
+|---|---|---|
+| 判断选题是否值得做 | [research-planning](../skills/research-planning/SKILL.md) | 这个研究方向还有创新性吗？即使全成功，贡献足够吗？ |
+| 确定可检验方案 | [experiment-design](../skills/experiment-design/SKILL.md) | 帮我设计下一轮实验，只看切分和泄漏风险。 |
+| 把证据写成论文 | [academic-paper-writing](../skills/academic-paper-writing/SKILL.md) | 完善论文实验章节，保留负结果。 |
+| 评审与决定何时收束 | [research-review](../skills/research-review/SKILL.md) | 按目标期刊标准审稿，只指出会改变结论的问题。 |
+
+## Windows 用户级安装
+
+已有源码可跳过前两行。管理工具使用 Python 3.11 及以上的标准库。技能正文是 Markdown，使用时无需 Python。
+
+```powershell
+git clone https://github.com/o1-ship-it/skills.git
+cd skills
+python tools/manage.py install
+python tools/manage.py status
+python tools/discover.py
+```
+
+工具默认写入本机 Codex 安装器使用的 `$CODEX_HOME/skills`，未设置时用 `~/.codex/skills`。若宿主只扫描当前官方文档的用户目录，每条管理命令均加 `--dest "$HOME/.agents/skills"`。同一技能只装一份。只要某一个技能时，可单独复制其整个文件夹到宿主已识别的技能目录，手工副本由自己维护。
+
+新会话可直接用自然语言提问，也可以输入 `$research-planning` 明确指定。使用 `/skills` 或发现脚本检查是否加载。若列表滞后，重启对应客户端。开发时使用 `python tools/discover.py --codex <可执行文件路径>` 核对指定客户端。
+
+自动选择取决于宿主和模型。支持 `omit_skill_descriptions` 的 CLI 可用 `codex --disable omit_skill_descriptions` 仅为本次交互显示描述。这个开关影响该会话全部技能。必须命中时显式点名。需要组合时可说“用 $academic-paper-writing 写结果段，再用 $experiment-design 只设计缺失的消融，已做与拟做分开”。
+
+## 希望提高触发率时
+
+桌面聊天可把[这句提示](../examples/research-session.txt)放在科研会话的第一条任务前。Windows 终端可从实际研究目录调用本仓库的脚本，当前目录仍是你的研究目录。
+
+```powershell
+& "路径替换为仓库目录/tools/start-research.ps1" -Task "帮我设计下一轮实验，只评估泄漏风险。"
+```
+
+脚本会在当前任务前加同一行提示，支持描述开关的客户端还会为这个会话显示技能描述。可选 `-Codex` 指定 .exe 或 .ps1，`-Preview` 只显示拟使用的选项与提示。使用时遵守现有客户端设置。它会把任务作为命令行参数传递，敏感材料请在会话打开后提供。实测情况见[验收记录](verification.md)。
+
+## 如何维护
+
+```powershell
+python tools/manage.py check
+git fetch --tags origin
+git diff HEAD origin/main -- skills VERSION tools
+git pull --ff-only
+python -X utf8 -m unittest discover -s tests -v
+python tools/manage.py update
+```
+
+上例适用已有可信 origin、跟踪 main 的工作副本。check 仅显示本地 HEAD 和 origin 默认分支 HEAD，差异需要审阅。固定版本建议审阅后检出相应标签。仅在手动请求时联系上游。临时回到上一次状态用 `python tools/manage.py rollback`，卸载用 `python tools/manage.py uninstall`，再次 rollback 可恢复最近卸载。
+
+同名未受管目录、本地定制、缺件或链接会阻止覆盖。安装状态和备份保存在技能目录旁边的隐藏目录，例如 `.skills-research-state/toolkit`。备份会保留，避免把它们提交到仓库。更多恢复细节见[维护说明](maintenance.md)。
+
+## 可选配合
+
+[reader-first-writing](../skills/reader-first-writing) 独立安装，负责读者视角与局部语言修订。一般段落润色无需整套论文流程。证明核验、数学排版和数学英文润色只在对应需求下使用各自专用技能。Office 文件制作由目标格式的工具负责。详细内容按需读取，研究结论、署名、许可和支出仍由项目本身决定。
+
+
+[Verification](verification.md) · [Maintenance](maintenance.md) · [MIT](../LICENSE)

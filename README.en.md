@@ -53,10 +53,16 @@ Or download the skills ZIP from [Releases](https://github.com/o1-ship-it/skills/
 
 ## Update
 
-For gh-managed installs use `gh skill update --dry-run` then `gh skill update context-handoff`. For manual installs, preserve edits outside discovery directories, review changes and replace the desired folder. Move the folder out to uninstall or restore a backup to roll back. Keep using the original manager for installations from individual projects.
+For gh-managed installs use `gh skill update --dry-run` then `gh skill update context-handoff`. For manual installs, preserve edits outside discovery directories, review changes and replace the desired folder. Move the folder out to uninstall or restore a backup to roll back. Existing installs keep working. Use this repository for future updates. For previous research-manager installs, run `python tools/manage.py status` here and review before updating. Add `--reader` for its separate writing group. For a single unmanaged skill, run `python tools/install.py prompt-refiner`. Existing edits are protected.
 
-## Sources
+## Independent judgment
 
-[Research Toolkit](https://github.com/o1-ship-it/research-toolkit) · [Context Handoff](https://github.com/o1-ship-it/context-handoff) · [Reader-First Writing](https://github.com/o1-ship-it/reader-first-writing)
+> Use $prompt-refiner to ask a reviewer if A is inherently faster. I lean toward A. It finished in eight minutes on two machines. B took ten minutes on one. No decision yet.
 
-Prompt Refiner is maintained here. Versions in [sources.json](sources.json) pin the upstream projects. Changes go to the source once. Original material distributed here is available under [MIT](LICENSE).
+The reviewer can flag unequal resources, support a preference when warranted or explain why the evidence is inconclusive. Fixed constraints stay fixed. See the [worked examples](docs/independent-judgment.md).
+
+## One repository, seven independent skills
+
+[Research](docs/research.en.md) · [Handoff](docs/handoff.en.md) · [Writing](skills/reader-first-writing/README.en.md) · [Migration and history](docs/migration.md) · [MIT](LICENSE)
+
+The only maintained source for each skill is its folder under skills/. All installers and release archives use those folders.

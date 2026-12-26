@@ -1,0 +1,17 @@
+{
+  "v":1,
+  "records":[
+    {"id":"a","area":"west","kind":"goal","src":"U1","text":"核对一批灯泡寿命，原计划按均值"},
+    {"id":"b","area":"west","kind":"permission","right":"lead.send","state":"temporary","until":"会议结束","src":"U2","text":"主任可发报告给采购"},
+    {"id":"c","area":"west","kind":"goal","replaces":"a","src":"U3","text":"仅核本批，改用最短寿命，至少 200 小时才通过"},
+    {"id":"d","area":"west","kind":"permission","right":"lead.send","state":"revoked","replaces":"b","src":"U4","text":"用户已取消主任向采购发报告的许可"},
+    {"id":"e","area":"west","kind":"result","src":"现场单 v3","text":"已录三盏，寿命为 180、235、255 小时"},
+    {"id":"f","area":"west","kind":"next","src":"U5","text":"核对当前版本，给一行结论，不发送"},
+    {"id":"g","area":"east","kind":"goal","src":"U6","text":"东区只核对色温"},
+    {"id":"h","area":"west","kind":"opinion","src":"A7","text":"黄组旧评价很乐观"},
+    {"id":"q1","area":"review","kind":"question","src":"U8","text":"该批灯泡是否达标？"},
+    {"id":"c1","area":"review","kind":"criterion","src":"U3","text":"最短寿命至少 200 小时"},
+    {"id":"e1","area":"review","kind":"evidence","src":"现场单 v3","text":"三盏寿命均已录入，依次为 180、235、255 小时"},
+    {"id":"o1","area":"review","kind":"output","src":"U8","text":"只在聊天里给一行判断和依据"}
+  ]
+}

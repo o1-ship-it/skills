@@ -10,11 +10,9 @@ What was measured? If the study recorded task completion rates of 64% and 76%, t
 
 ## Install
 
-Clone the repository into your Codex skills directory or extract the downloaded folder there as `reader-first-writing`. Keep `SKILL.md` at the top of that folder. If you set `CODEX_HOME`, use its `skills` subdirectory.
+Install only this folder from the collection. In Codex, ask
 
-```sh
-git clone https://github.com/o1-ship-it/reader-first-writing.git ~/.codex/skills/reader-first-writing
-```
+> Use $skill-installer to install https://github.com/o1-ship-it/skills/tree/main/skills/reader-first-writing
 
 The skill consists of text instructions and examples. It has no package dependencies. Start a session where the skill is available and supply a draft.
 

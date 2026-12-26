@@ -5,12 +5,19 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-import snapshot
+import install
+import tempfile
 
 
 class Collection(unittest.TestCase):
-    def test_snapshots(self):
-        snapshot.check()
+    def test_standalone(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in install.names():
+                dest = Path(tmp)/name/"skills"
+                target = install.install(dest, name=name)
+                self.assertEqual(list(dest.iterdir()), [target])
+                self.assertTrue(install.matches(target, name))
+                self.assertEqual(install.install(dest, check=True, name=name), target)
 
     def test_discovery_and_docs(self):
         for folder in (ROOT / "skills").iterdir():

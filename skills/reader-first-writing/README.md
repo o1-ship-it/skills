@@ -18,17 +18,9 @@
 
 ## 使用方式
 
-将仓库克隆到本机的 Codex 技能目录，或把下载解压的文件夹命名为 `reader-first-writing`，放在其他技能旁边。确保 `SKILL.md` 直接位于该文件夹下。技能本身不需要安装 Python 包或设置 API 密钥。
+从统一仓库单独安装这项技能。在 Codex 中输入
 
-```sh
-git clone https://github.com/o1-ship-it/reader-first-writing.git ~/.codex/skills/reader-first-writing
-```
-
-PowerShell 用户可使用下列命令。如果自定义了 `CODEX_HOME`，请将目标位置改为该目录下的 `skills/reader-first-writing`。
-
-```powershell
-git clone https://github.com/o1-ship-it/reader-first-writing.git "$HOME\.codex\skills\reader-first-writing"
-```
+> 用 $skill-installer 安装 https://github.com/o1-ship-it/skills/tree/main/skills/reader-first-writing
 
 在能发现该技能的新会话里附上稿件，任选一种方式开始。
 

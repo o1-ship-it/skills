@@ -31,3 +31,15 @@ class PromptRefiner(unittest.TestCase):
         folder = ROOT/"skills/prompt-refiner"
         self.assertTrue((folder/"agents/openai.yaml").is_file())
         self.assertLess(len((folder/"SKILL.md").read_text("utf8")),2000)
+
+    def test_judgment_examples(self):
+        cases = json.loads((ROOT/"tests/judgment.json").read_text("utf8"))
+        rows = {r["id"]:r for r in cases}
+        self.assertEqual(len(rows), 8)
+        self.assertEqual({k for k,r in rows.items() if "recipient" in r},
+                         {"bias", "fixed", "english", "fair"})
+        self.assertIn("2.5%", rows["wrong"]["answer"])
+        self.assertIn("无需修改", rows["right"]["answer"])
+        self.assertIn("证据不足", rows["thin"]["answer"])
+        self.assertEqual(rows["short"]["answer"], rows["short"]["request"].split("：")[-1])
+        self.assertIn("不用实施", rows["fixed"]["answer"])

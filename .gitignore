@@ -5,3 +5,6 @@ dist/
 .venv/
 local/
 *.log
+
+experiments/
+private/

@@ -1,6 +1,6 @@
 # Prompt Refiner · 给另一个智能体写任务
 
-[中文首页](../README.md) · [English overview](../README.en.md) · [Skill](../skills/prompt-refiner/SKILL.md) · [Ten recorded examples](../tests/prompt-refiner.json)
+[中文首页](../README.md) · [English overview](../README.en.md) · [Skill](../skills/prompt-refiner/SKILL.md) · [Ten earlier examples](../tests/prompt-refiner.json) · [v0.3.0 独立判断 / Independent judgment](independent-judgment.md)
 
 > 用 $prompt-refiner 帮我整理成可以直接发的提示词。保留我的语气和限制，能少改就少改。只给正文。
 
@@ -28,7 +28,7 @@ The skill edits the brief, leaving execution to the recipient. State what the re
 
 One English request kept the local scope and a deployment restriction. Its final draft read “Rebuild the demo locally and let me take a look before anything goes live. Don’t deploy.” A fresh recipient identified local rebuilding as the task and deployment as out of scope.
 
-## 验收与局限 · Evaluation
+## v0.2.0 验收与局限 · Earlier evaluation
 
 使用 Codex app-server，模型 gpt-6.3-astra，low。每题启动新进程、临时目录和独立的只读会话，以已安装的技能路径显式调用。使用合成业务场景。十个最终版本案例中有六个来自开发期复测，四个是新题。每题评阅最终答复，未将过程提示计入正文。评阅问题包括是否增加目标或授权、是否保留语气和限制、是否无故扩大工作量。记录见 [JSON](../tests/prompt-refiner.json)。文件案例仅提供所列模拟资料。
 

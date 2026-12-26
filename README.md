@@ -68,10 +68,16 @@ gh skill update --dry-run
 gh skill update context-handoff
 ```
 
-手动安装请先备份定制，比较所装版本与新版本，移出旧目录再复制新版。卸载时仅移出目标技能，回滚时恢复备份。由独立项目管理的安装继续使用其原有更新方式。集合不会在运行时检查版本。
+手动安装请先备份定制，比较所装版本与新版本，移出旧目录再复制新版。卸载时仅移出目标技能，回滚时恢复备份。旧安装仍可使用，后续从本仓库更新。详见[迁移与兼容](docs/maintenance.md)。
 
-## 源码与许可
+## 独立判断
 
-[Research Toolkit](https://github.com/o1-ship-it/research-toolkit) · [Context Handoff](https://github.com/o1-ship-it/context-handoff) · [Reader-First Writing](https://github.com/o1-ship-it/reader-first-writing)
+> 用 $prompt-refiner 给评估者拟一句话。我倾向甲，甲用两台机器跑了 8 分钟，乙用一台跑了 10 分钟。请他判断这能否证明甲算法本身更快，先别选方案。
 
-Prompt Refiner 在本仓库维护。集合按[固定提交](sources.json)同步这些项目，可从一个入口安装。修改在各自源项目进行。此仓库分发的自研内容采用 [MIT](LICENSE) 许可。
+评估者可以指出机器数量不同，也可以在证据充分时支持你的选择。已定边界仍然有效。见[对照示例](docs/independent-judgment.md)。
+
+## 一个仓库，七个独立技能
+
+[科研工具](docs/research.md) · [会话交接](docs/handoff.md) · [读者视角写作](skills/reader-first-writing/README.md) · [原仓库与提交历史](docs/migration.md) · [MIT](LICENSE)
+
+每个技能的唯一维护目录为 `skills/<名称>/`。从源码单独安装可用 `python tools/install.py prompt-refiner`，不会覆盖不同的本地副本。

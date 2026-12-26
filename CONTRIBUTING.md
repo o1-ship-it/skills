@@ -1,18 +1,23 @@
-# Maintaining the collection · 维护集合
+# Maintaining Skills · 集中维护
 
-每个技能只在一个地方维护。独立项目是各自的源仓库，集合里有固定版本的可安装副本。新增的独立小技能可直接在此维护，无需单建仓库。原 Reader-First Writing 仓库及提交历史保留；本集合中的同作者版本随本集合按 MIT 分发。
+All edits belong in this repository. Each skill has one source directory under `skills/`. Do not edit the legacy repositories to release a feature. Preserve the [original commit history](docs/migration.md).
 
-## Refresh a snapshot
+## Changes
 
-1. Review the upstream license, file list and diff. Update the full commit in sources.json. Keep local clones of the three projects under one parent directory.
-2. Run `python tools/snapshot.py --repos ../upstreams --out ../preview` with a fresh output path. The exporter reads Git objects, never executes upstream scripts, and refuses unexpected files.
-3. Diff the preview. Replace the affected directories and snapshots.json together. Leave native skills alone. Verify with `python tools/snapshot.py` and `python -X utf8 -m unittest discover -s tests -v`. The offline check compares normalized text to the recorded digests. To verify provenance, regenerate from Git and compare both directories.
-4. Update VERSION, CHANGELOG and both READMEs. Review the tag and ZIP contents. Use semantic versioning. Keep user examples synthetic. Never include local journals, model logs, credentials or private workspace paths.
+1. Keep each skill usable on its own. Define a specific trigger and a nearby case that should stay out of scope. Load optional material on demand. Preserve explicit user corrections, task boundaries and the difference between drafting and execution.
+2. Keep instructions, references and any scripts within the skill directory. Update both READMEs. Add realistic, synthetic examples. Verify changes in a clean conversation and keep examples outside the installed folder unless needed at runtime.
+3. Check the license of every dependency. Preserve required notices. Do not commit user journals, credentials, absolute workstation paths, private projects or session transcripts.
+4. Run `python -X utf8 -m unittest discover -s tests -v` and `python tools/package_release.py` from the root with Python 3.11+. For a new file type, review the distribution allowlist in tools/install.py. Inspect the generated archives. Model probes are optional, consume account quota and never run in CI.
+5. Check the existing management state before changing any group. Preserve the four Research Toolkit names and the separate reader group unless an explicit migration is tested. The handoff installer defaults to its original single skill. The research marketplace contains only the four research skills.
 
-## Add a native skill
+## Releases
 
-Create one self-contained folder under skills/. Keep the description specific, include trigger examples and a negative case, and attach evidence of an isolated functional check. Document only needed dependencies. Changes to scope or defaults need a compatibility note. Use MIT for original contributions and retain applicable third-party notices.
+Use one version in VERSION. Record scope and migration in CHANGELOG.md. Tag the tested commit and publish the matching ZIPs from a clean checkout. Use a patch for compatible fixes, a minor version for new capabilities and a major version for incompatible changes. New release links must use the unified repository.
+
+## 中文说明
+
+只在本仓库修改、验证和发布。每个技能只有一份正文。提交前核对双语说明、第三方许可和隐私，做一次正向、反向与边界验证。不要向公共仓库提交私人记录。发布时从同一提交生成七项集合、单项安装包和研究插件。详见[兼容说明](docs/maintenance.md)。
 
 ## Design references
 
-[OpenAI plugins](https://github.com/openai/plugins) demonstrates the marketplace layout. [Codex skills](https://developers.openai.com/codex/skills/) describes discovery. This collection uses plain skill folders to support selective installation. [antfu/skills](https://github.com/antfu/skills) informed the separation between authored content and generated snapshots. [mattpocock/skills](https://github.com/mattpocock/skills) illustrates small composable tasks. These are design references. No source from those collections is bundled.
+[OpenAI plugins](https://github.com/openai/plugins) describes marketplace layout. [Codex skills](https://developers.openai.com/codex/skills/) covers discovery. [antfu/skills](https://github.com/antfu/skills) informed the earlier snapshot design. [mattpocock/skills](https://github.com/mattpocock/skills) illustrates small composable tasks. No implementation from those collections is bundled.

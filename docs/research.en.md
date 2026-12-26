@@ -1,0 +1,45 @@
+# Research Toolkit
+
+[中文](research.md) · [Skills](../README.md) · [Design](design.md) · [History](research-history.md) · [MIT](../LICENSE)
+
+**If every experiment succeeds, is the contribution worth publishing?** Test the idea before committing resources. Design a fair comparison, write from evidence and decide which review concerns could change the conclusion.
+
+> On the same 100 questions, A answered 70 correctly and B answered 73. Report a 3 percentage point difference. Estimating uncertainty for a paired comparison needs item-level outcomes. Ask for that analysis separately and keep the observed result intact.
+
+| Skill | Example request |
+|---|---|
+| research-planning | If everything works, what new knowledge would the proposed study contribute to this journal? |
+| experiment-design | Design a paired comparison. Check for leakage and specify the analysis unit. |
+| academic-paper-writing | Turn these observations into a results section without inventing missing controls. |
+| research-review | Assess whether the evidence supports the main claim and what would justify stopping. |
+
+For local writing edits, optionally install [reader-first-writing](../skills/reader-first-writing) separately. Leave routine progress questions, unrelated fixes and casual ideas outside these workflows.
+
+## Install on Windows
+
+Start in the parent directory with Python 3.11+ and Codex CLI. The skills themselves have no runtime dependencies.
+
+```powershell
+git clone https://github.com/o1-ship-it/skills.git
+cd skills
+python tools/manage.py install
+python tools/manage.py status
+python tools/discover.py
+```
+
+The manager defaults to the installer-compatible `$CODEX_HOME/skills` or `~/.codex/skills`. For a host using the documented `~/.agents/skills` path, add `--dest "$HOME/.agents/skills"` to each management command. Use one location. For a single unmanaged skill, copy only its directory under skills. Use a fresh session or restart the client if needed.
+
+Implicit selection is model-dependent. On supporting CLIs, run `codex --disable omit_skill_descriptions` to include descriptions for just that session. Explicitly use `$experiment-design` to request the protocol skill. Pair it with `$academic-paper-writing` only when drafting and designing new experiments are both in scope.
+
+For optional guidance in a single session, prepend the [routing hint](../examples/research-session.txt) to the first request, or invoke `tools/start-research.ps1 -Task "Design the next experiment"` from the active research directory. The launcher uses the description flag when supported. Use `-Preview` to inspect its options. Pass sensitive content inside the conversation rather than on the command line.
+
+## Update and recover
+
+Run `python tools/manage.py check` manually to compare local and remote HEADs. For a trusted Git checkout tracking main, fetch tags, inspect upstream changes, fast-forward with `git pull --ff-only`, run `python -X utf8 -m unittest discover -s tests -v`, then run `python tools/manage.py update`. The manager refuses to overwrite untracked or modified skill folders. Use `rollback` for the previous state, or `uninstall` to remove managed skills and keep a recoverable backup next to the skills directory.
+
+The release builder generates an optional plugin containing only the four research skills. Use either direct skills or a plugin. The standalone install requires no marketplace, hooks or global instructions. The package does not grant authority to spend, share, submit a paper or change the research question.
+
+Run `python tools/package_release.py` to build local source and marketplace ZIPs. To try the plugin in an isolated Codex home, extract the marketplace ZIP, run `codex plugin marketplace add .` from its root, then `codex plugin add research-toolkit@research-local`. Verify the four names prefixed with `research-toolkit:`. Remove with `codex plugin remove research-toolkit@research-local` and `codex plugin marketplace remove research-local`. Keep only one active installation.
+
+
+[Verification](verification.md) · [Maintenance](maintenance.md) · [MIT](../LICENSE)
