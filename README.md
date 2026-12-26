@@ -1,0 +1,66 @@
+# Skills
+
+[![Checks](https://github.com/o1-ship-it/skills/actions/workflows/check.yml/badge.svg)](https://github.com/o1-ship-it/skills/actions/workflows/check.yml) [![Release](https://img.shields.io/github/v/release/o1-ship-it/skills?color=2563eb)](https://github.com/o1-ship-it/skills/releases/latest) [![License](https://img.shields.io/badge/license-MIT-16825d)](LICENSE)
+
+[English](README.en.md) · [安装](#安装) · [更新](#更新) · [来源与维护](CONTRIBUTING.md)
+
+**为当前任务选一个合适的技能。** 想写清一段话、判断一个选题值不值得做，或让新会话从正确的版本继续，都可以单独使用。每个目录自带所需说明，无需全局规则、后台服务或额外 API 密钥。
+
+## 从问题开始
+
+| 你遇到的问题 | 选择 | 试着这样说 |
+|---|---|---|
+| 一段话每句都懂，连起来却有跳步 | [reader-first-writing](skills/reader-first-writing) | 找到读者第一次跟不上的地方，只改这一段。 |
+| 实验都做成了，贡献可能仍然不够 | [research-planning](skills/research-planning) | 即使全部成功，相比最接近的工作还增加了什么？ |
+| 同一批题跑了多次，样本量怎么算 | [experiment-design](skills/experiment-design) | 按题配对，区分独立样本和重复测量。 |
+| 有了表格，写结果时容易夸大 | [academic-paper-writing](skills/academic-paper-writing) | 只写结果段，分开实测数据与解释。 |
+| 评审意见很多，想知道何时可以收束 | [research-review](skills/research-review) | 哪些问题可能推翻主张，哪些留到下一篇？ |
+| 新聊天沿用了旧结论或过期授权 | [context-handoff](skills/context-handoff) | 交给下一班，保留撤销记录和待验证的断点。 |
+
+## 两个组合示例
+
+**已有数据，缺一个对照**
+
+> 用 $academic-paper-writing 写两句结果。相同的 100 道题，A 答对 70 题，B 答对 73 题。再用 $experiment-design 说明还需什么配对数据。别把待做分析写成已有结论。
+
+可以报告差异为 3 个百分点。只凭两个总数，无法知道有多少题从错变对、从对变错。
+
+**需要一份不受旧意见影响的评审**
+
+> 用 $context-handoff 只导出问题、现行判据、原始证据和回答限制。不要附上旧评语或预判。
+
+将核过的材料交给无共享历史的新会话，再使用 `$research-review`。确认旧评语没有通过共享文件或记忆进入评审上下文。
+
+## 安装
+
+已有同名技能时先检查 `/skills`，避免重复安装。新用户可让 Codex 按目录安装，例如
+
+> 用 $skill-installer 从 https://github.com/o1-ship-it/skills/tree/main/skills/context-handoff 安装这个技能。
+
+支持 [gh skill](https://cli.github.com/manual/gh_skill_install) 的 GitHub CLI 可安装单项，或使用第二条安装整个集合。二选一。
+
+```powershell
+gh skill install o1-ship-it/skills context-handoff --agent codex --scope user
+gh skill install o1-ship-it/skills --all --agent codex --scope user
+```
+
+也可以下载 [Release](https://github.com/o1-ship-it/skills/releases/latest) 中的技能 ZIP，解压后选取所需文件夹，复制到 `~/.agents/skills/`。只供一个项目使用时放在该项目的 `.agents/skills/`。某些安装器使用 `$CODEX_HOME/skills` 或 `~/.codex/skills`。选择一个当前宿主识别的位置。确保路径形如 `context-handoff/SKILL.md`，不要多套一层目录。
+
+开启新会话，用 `/skills` 确认。可按任务自然选择，重要操作建议显式点名。技能不会获得额外权限。
+
+## 更新
+
+使用 gh 安装时先预览，再按需更新。
+
+```powershell
+gh skill update --dry-run
+gh skill update context-handoff
+```
+
+手动安装请先备份定制，比较所装版本与新版本，移出旧目录再复制新版。卸载时仅移出目标技能，回滚时恢复备份。由独立项目管理的安装继续使用其原有更新方式。集合不会在运行时检查版本。
+
+## 源码与许可
+
+[Research Toolkit](https://github.com/o1-ship-it/research-toolkit) · [Context Handoff](https://github.com/o1-ship-it/context-handoff) · [Reader-First Writing](https://github.com/o1-ship-it/reader-first-writing)
+
+集合按[固定提交](sources.json)同步这些项目，可从一个入口安装。修改在各自源项目进行。此仓库分发的自研内容采用 [MIT](LICENSE) 许可。

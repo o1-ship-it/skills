@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reader-First Writing"
+  short_description: "Edit reports and papers for clarity and sound reasoning"
+  default_prompt: "Use $reader-first-writing to find where readers lose the thread and revise the draft without changing its evidence."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Context Handoff"
+  short_description: "Transfer scoped context and resume verified work"
