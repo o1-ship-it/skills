@@ -8,12 +8,23 @@
 
 | When you need to… | Choose | Try asking |
 |---|---|---|
+| Brief another agent in your own voice | [prompt-refiner](skills/prompt-refiner) | Make this ready to send. If it already works, keep my words. |
 | Repair a missing link in a paragraph | [reader-first-writing](skills/reader-first-writing) | Where does a first-time reader lose the thread? Fix just that transition. |
 | Decide whether a project is worth doing | [research-planning](skills/research-planning) | If every result holds, what do we learn beyond the closest study? |
 | Design a fair comparison | [experiment-design](skills/experiment-design) | We tested each query five times. What is the independent unit? |
 | Turn results into defensible prose | [academic-paper-writing](skills/academic-paper-writing) | Draft the results section. Separate measurements from explanations. |
 | Decide which revisions matter | [research-review](skills/research-review) | Which objections could overturn the claim? What can wait? |
 | Resume in a fresh chat | [context-handoff](skills/context-handoff) | Preserve revoked permissions, corrections and the last verified step. |
+
+## Keep the user’s intent
+
+> Use $prompt-refiner. I need a message for the project agent. It knows about the index fix already. The offline second page still repeats. Just find out why, no changes yet.
+
+A short draft might read
+
+> Find out why page two repeats in offline mode. Please leave the code unchanged for now.
+
+Clear requests can pass through unchanged. Drafting a message does not authorize its execution. [Examples and evaluation](docs/prompt-refiner.md)
 
 ## Combine only what you need
 
@@ -48,4 +59,4 @@ For gh-managed installs use `gh skill update --dry-run` then `gh skill update co
 
 [Research Toolkit](https://github.com/o1-ship-it/research-toolkit) · [Context Handoff](https://github.com/o1-ship-it/context-handoff) · [Reader-First Writing](https://github.com/o1-ship-it/reader-first-writing)
 
-Versions in [sources.json](sources.json) pin the upstream projects. Changes go to the source once. Original material distributed here is available under [MIT](LICENSE).
+Prompt Refiner is maintained here. Versions in [sources.json](sources.json) pin the upstream projects. Changes go to the source once. Original material distributed here is available under [MIT](LICENSE).

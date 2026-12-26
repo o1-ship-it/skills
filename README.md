@@ -10,12 +10,23 @@
 
 | 你遇到的问题 | 选择 | 试着这样说 |
 |---|---|---|
+| 想让另一个智能体按你的意思做事 | [prompt-refiner](skills/prompt-refiner) | 帮我把这段话整理成能直接发的提示词，别替我做决定。 |
 | 一段话每句都懂，连起来却有跳步 | [reader-first-writing](skills/reader-first-writing) | 找到读者第一次跟不上的地方，只改这一段。 |
 | 实验都做成了，贡献可能仍然不够 | [research-planning](skills/research-planning) | 即使全部成功，相比最接近的工作还增加了什么？ |
 | 同一批题跑了多次，样本量怎么算 | [experiment-design](skills/experiment-design) | 按题配对，区分独立样本和重复测量。 |
 | 有了表格，写结果时容易夸大 | [academic-paper-writing](skills/academic-paper-writing) | 只写结果段，分开实测数据与解释。 |
 | 评审意见很多，想知道何时可以收束 | [research-review](skills/research-review) | 哪些问题可能推翻主张，哪些留到下一篇？ |
 | 新聊天沿用了旧结论或过期授权 | [context-handoff](skills/context-handoff) | 交给下一班，保留撤销记录和待验证的断点。 |
+
+## 只改需要改的地方
+
+> 用 $prompt-refiner 帮我给同一个项目里的助手顺一下，还是我平时说话的样子。那个，别都重做呀，首页就那块，那个大标题太挤了，我是说手机端，电脑端先别碰。
+
+一份可直接发出的改稿可以是
+
+> 别都重做呀，就调一下手机端首页那个大标题，太挤了。电脑端先别碰。
+
+如果原话已经够用，就保留原话。只拟稿时不会替收件人执行任务。[更多例子和实测](docs/prompt-refiner.md)
 
 ## 两个组合示例
 
@@ -63,4 +74,4 @@ gh skill update context-handoff
 
 [Research Toolkit](https://github.com/o1-ship-it/research-toolkit) · [Context Handoff](https://github.com/o1-ship-it/context-handoff) · [Reader-First Writing](https://github.com/o1-ship-it/reader-first-writing)
 
-集合按[固定提交](sources.json)同步这些项目，可从一个入口安装。修改在各自源项目进行。此仓库分发的自研内容采用 [MIT](LICENSE) 许可。
+Prompt Refiner 在本仓库维护。集合按[固定提交](sources.json)同步这些项目，可从一个入口安装。修改在各自源项目进行。此仓库分发的自研内容采用 [MIT](LICENSE) 许可。

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Prompt Refiner"
+  short_description: "Draft faithful prompts for another agent"
