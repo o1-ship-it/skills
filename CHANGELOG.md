@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1
+
+- Restore the entire `research-review` directory from v0.4.0, including its discovery description and review closure guidance. Research Planning and Experiment Design retain the v0.5.0 changes. No other skill content changed.
+- 仅将审稿技能恢复到 v0.4.0。研究规划和实验设计保留 v0.5.0 的改进。
+
 ## 0.5.0
 
 - Research Planning checks whether the next milestone will still resolve the original question. Experiment Design compares prior runs and reconciles cumulative spending before proposing staged funding. Research Review separates required evidence from optional extensions.

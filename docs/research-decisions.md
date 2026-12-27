@@ -12,7 +12,11 @@
 | 审稿人要求增加场地 | 限原场地的主张可注明边界。坚持外推而缺独立证据时需补证。 |
 | 只报进度 | 直接答复，无须启动研究流程。 |
 
-## 触发观察 / Routing observations
+## v0.5.0 触发观察 / Routing observations
+
+下列结果仅对应 v0.5.0 开发期间的测试。v0.5.1 已恢复旧版审稿入口，未重新测试自然触发。
+
+These observations predate the review rollback. Automatic selection was not retested for v0.5.1.
 
 在临时只读会话里，每种设置各试五个科研问题和一个进度问题。以成功读取目标技能文件的命令为观察依据。更新前和首轮更新后均未在五个普通问题中观察到目标读取。原有[通用提示](../examples/research-session.txt)下为 3/5，包含一次额外读取。最后只微调了两份按需参考，入口未变。将以下分工提示放在问题前为 5/5，其中一次工作区发现超时后重试成功。所有设置下，进度题都没有观察到读取。
 
