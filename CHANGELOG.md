@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0
+
+- Research Planning checks whether the next milestone will still resolve the original question. Experiment Design compares prior runs and reconciles cumulative spending before proposing staged funding. Research Review separates required evidence from optional extensions.
+- See the [worked decisions](docs/research.en.md) and [中文示例](docs/research.md). The same eight standalone skills and four-skill research plugin remain available. No project records, account access or migration required.
+- Research packages now reject missing or unlinked reference notes.
+
 ## 0.4.0
 
 - Add [Adaptive Tutor](docs/adaptive-tutor.md) for goal-specific practice, optional private records and follow-up across sessions. Existing Markdown guides work without conversion.

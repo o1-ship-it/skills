@@ -1,6 +1,6 @@
 ---
 name: research-planning
-description: "科研立项、研究方向还有创新性吗、查新、选题可行性与目标期刊贡献判断。Assess novelty, feasibility or venue fit of a proposed study. Skip progress reports, casual brainstorming and reviews of completed papers."
+description: "科研立项、查新、创新性与期刊定位，研究主线是否走偏、阶段投入是否值得继续。Assess novelty, feasibility, venue fit or whether to continue a research direction. Skip status reports, casual ideas and manuscript review."
 ---
 
 # 研究立项 · Research planning
@@ -12,6 +12,6 @@ description: "科研立项、研究方向还有创新性吗、查新、选题可
 **即使所有预期实验全部成功，学术贡献是否足以达到目标期刊的要求？** 在完整立项或价值判断中先答这一问。列出即使成功也成立的最强质疑，把与近期同类稿件相比仍成立的增量和价值缺口讲清。缺目标期刊时只给条件判断。把可做性和贡献分开，区分设想与已经验证的事实。
 
 - 需要真实查新、开源复现核查或期刊定位时，读 [查新与定位](references/novelty.md)。仅据给定材料时说明覆盖范围。
-- 正式投入前或要求立项反方审查、里程碑时，读 [反方与停止条件](references/decision.md)。
+- 阶段决策先对照最终科学目标、本阶段要消除的不确定性和当前方法。正式投入、主线偏移、里程碑或止损时，读 [反方与停止条件](references/decision.md)。
 
 结论可以是继续、先做一项低成本区分性检查、或暂停。给出改变判断所需的最小证据。只在用户另要具体实验方案时接续 experiment-design，沿用已确定的问题，避免重做立项。

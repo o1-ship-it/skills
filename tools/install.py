@@ -37,6 +37,11 @@ def files(name):
                 or (name == NAME and path == "scripts/packet.py")):
             raise ValueError("Review unexpected skill file: " + path)
         manifest.append(path)
+    if name in {"research-planning", "experiment-design", "research-review"}:
+        entry = (root / "SKILL.md").read_text(encoding="utf-8")
+        linked = set(re.findall(r"\]\((references/[^)]+)\)", entry))
+        if linked != {p for p in manifest if p.startswith("references/")}:
+            raise ValueError(f"Missing or unlinked reference in {name}")
     if name == "adaptive-tutor" and set(manifest) != {
         "SKILL.md", "agents/openai.yaml", "references/records.md"
     }:

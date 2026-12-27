@@ -27,6 +27,10 @@ A short draft might read
 
 Clear requests can pass through unchanged. Drafting a message does not authorize its execution. [Examples and evaluation](docs/prompt-refiner.md)
 
+## Is the next experiment worth funding?
+
+Use `$research-planning` to check whether a milestone advances the original question, `$experiment-design` to compare prior runs and spending, or `$research-review` to decide which new evidence a claim requires. [See a worked budget decision](docs/research.en.md).
+
 ## Combine only what you need
 
 > Use $academic-paper-writing to report that A got 70 and B got 73 of the same 100 questions right. Use $experiment-design to identify the missing paired data. Keep proposed work separate.

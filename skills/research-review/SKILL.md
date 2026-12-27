@@ -1,6 +1,6 @@
 ---
 name: research-review
-description: "按目标期刊审稿、研究质量与投稿准备度评估、反方论证、修后复核和收敛判断。Peer review a study or manuscript, evaluate readiness or decide when to stop. Skip progress updates, isolated proofs and copyediting."
+description: "按目标期刊审稿、研究质量与投稿准备度评估、反方论证、审稿要求的补实验是否必要、修后复核与收敛。Review a study or manuscript, assess requested experiments or decide when to stop revising. Skip progress, isolated proofs and copyediting."
 ---
 
 # 审稿与收敛 · Research review
@@ -10,6 +10,6 @@ description: "按目标期刊审稿、研究质量与投稿准备度评估、反
 先用自己的话复述作者正在主张什么、相对谁增加了何种知识。尽力找到能推翻它的具体事实，并核清支持作者的最佳证据。区分已发现的错误、待核风险与猜测。每条重要意见指出位置、受影响的主张、依据和足够解决它的最小修正或收窄办法。
 
 - 整稿或方法审查、独立反方评议按需读 [审查依据](references/critique.md)。
-- 修订、结束条件与投稿准备判断读 [收敛与复核](references/closure.md)。
+- 审稿要求追加实验时，先问不做会留下哪个足以改变结论的缺口。补实验、修订、结束条件和投稿准备判断读 [收敛与复核](references/closure.md)。
 
 按影响分为核心阻断、可改善、未来方向。只对材料能支持的范围下判断。审稿建议与真实编辑决定分开。不得为追求赞成票更换评阅者、无限增加实验、擅自改稿或外发。

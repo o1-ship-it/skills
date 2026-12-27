@@ -15,6 +15,16 @@
 
 For local writing edits, optionally install [reader-first-writing](../skills/reader-first-writing) separately. Leave routine progress questions, unrelated fixes and casual ideas outside these workflows.
 
+## Decide whether to continue
+
+Choose the question that matters. In a new session, point to the current goal, prior evidence or ledger. These examples use synthetic data.
+
+- **Planning.** Ask $research-planning if two simulator speedups justify another when the objective is fewer sorting errors in production. Identify the missing link between speed and errors. A cheaper measurement process may still be useful.
+- **Funding.** Ask $experiment-design whether to buy weekend observations when only weekday logs exist. Spending of 30 already includes this month's 8. With a cap of 36 and no other commitments, one batch at 4 takes the total to 34. Two cost 38 cumulatively. Explain what one batch can establish before requesting it. For a new median of existing observations, reuse the logs.
+- **Review.** Ask $research-review whether a new city is essential. It may extend a single-city claim. A claim about unseen cities needs independent evidence if retained.
+
+The skills do not maintain a background ledger, authorize payment or execute studies. Name the skill when routing matters. See [verification notes and an optional session preface](research-decisions.md).
+
 ## Install on Windows
 
 Start in the parent directory with Python 3.11+ and Codex CLI. The skills themselves have no runtime dependencies.

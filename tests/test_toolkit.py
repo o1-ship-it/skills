@@ -11,6 +11,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import install
 import manage
 import package_release
 
@@ -52,6 +53,22 @@ class PackageChecks(unittest.TestCase):
         self.assertTrue(any(len(row[2]) > 1 for row in cases))
         names = {name for row in cases for name in row[2]}
         self.assertTrue(set(manage.SKILLS).issubset(names))
+
+    def test_standalone_reference_boundary(self):
+        name = "experiment-design"
+        with tempfile.TemporaryDirectory() as tmp, patch.object(install, "BASE", Path(tmp)):
+            folder = Path(tmp) / name
+            shutil.copytree(ROOT / "skills" / name, folder)
+            ref = folder / "references" / "funding.md"
+            self.assertIn("references/funding.md", install.files(name))
+            note = folder / "references" / "notes.md"
+            note.write_text("synthetic ledger", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                install.files(name)
+            note.unlink()
+            ref.unlink()
+            with self.assertRaises(ValueError):
+                install.files(name)
 
     def test_archives(self):
         with tempfile.TemporaryDirectory() as tmp:

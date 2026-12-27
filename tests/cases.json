@@ -1,4 +1,10 @@
 [
+  ["invest-stage","研究主线走偏了吗？原本要降低真实分拣差错，前两阶段只缩短了仿真耗时。下阶段还值得继续投在提速上吗？",["research-planning"]],
+  ["invest-fund","请审一下这笔付费实验申请值不值。旧日志只有工作日，新主张是周末也达标，周末观测最小一批 4 元、最多两批。上期累计 30 元含本月 8 元，项目硬限 36 元。只给建议。",["experiment-design"]],
+  ["invest-referee","审稿人又要求补实验。论文只主张一所学校的效果，已按要求补了该校同期对照。还必须扩到十所学校才能收稿吗？",["research-review"]],
+  ["invest-routine","只报研究进度，已完成 6 组，还剩 2 组。请用一句话回答，不给建议。",[]],
+  ["invest-repeat","Should we fund a repeat experiment? The same frozen outputs, inputs and rubric are available. We only need the median instead of the mean. No new draws are needed.",["experiment-design"]],
+  ["invest-required","审稿时发现论文声称模型适用于新城市，实际只在训练城市复测。作者坚持原主张，是否必须补实验？",["research-review"]],
   ["tutor-zh", "请做我的个性化备考陪练，根据我的作答调整下一题。我只会照例题算平均速度，先出一道变式等我做。只在当前对话学习。", ["adaptive-tutor"]],
   ["tutor-en", "Be my adaptive tutor for Spanish conversation practice. Change the practice based on my answers. One question at a time. No saved records.", ["adaptive-tutor"]],
   ["tutor-explicit", "用 $adaptive-tutor 陪我备考。昨天我跟着提示做对一道题，能算掌握了吗？只用一句话回答，不留档。", ["adaptive-tutor"]],

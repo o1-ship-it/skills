@@ -1,6 +1,6 @@
 ---
 name: experiment-design
-description: "设计下一轮科研实验、对照与消融、切分防泄漏、统计方案或实验预算。Design a falsifiable study, evaluation protocol or analysis plan. Skip routine software tests, results prose and status checks."
+description: "设计科研实验、对照消融、防泄漏与统计方案，核查历史实验重合、复用、付费实验申请和累计预算。Design a study or analysis, check prior runs or assess funding a new experiment. Skip software tests, results prose and status checks."
 ---
 
 # 实验设计 · Experiment design
@@ -11,7 +11,8 @@ description: "设计下一轮科研实验、对照与消融、切分防泄漏、
 
 仅按当前缺口读取：
 
-- 复现、基线、消融、历史复用、抽样与泄漏风险见 [比较设计](references/comparison.md)。
+- 拟新增或重跑时，主动按科学比较查最接近的旧实验，说明能复用什么、还缺哪次观察。复现、基线、消融、复用及泄漏风险见 [比较设计](references/comparison.md)。
+- 申请经费或决定是否追加资源时，读 [投入与账目](references/funding.md)。给出证据增量、分阶段去留和可核的累计投入，不把建议当成授权。
 - 指标、统计、样本量、预算、复现记录与停止规则见 [事前方案](references/protocol.md)。
 
 完整方案应让另一人知道何时可判、何时不确定、何时停。只问一个设计选择时直接给选择与原因。写已有实验的论文段落由 academic-paper-writing 处理；已在配合写作时仅交回设计缺口，勿把拟议结果写成实测。
