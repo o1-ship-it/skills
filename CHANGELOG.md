@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0
+
+- Academic Paper Writing now considers the visual explanation of a contribution during manuscript planning. An optional [figure guide](skills/academic-paper-writing/references/figures.md) covers design, evidence, editable production and inspection of rendered results.
+- 论文写作增加按需加载的科研插图指南，区分观测、数学构造和机制假设。新增[合成图例与盲评记录](docs/figures.md)。其余七个技能保持 v0.6.1 内容。
+- No mandatory drawing tools, new runtime dependencies or installation changes.
+
 ## 0.6.1
 
 - Restore the full `research-planning` directory from v0.5.1 in the standalone package, collection and Research Toolkit plugin. The other seven skills are unchanged from v0.6.0.

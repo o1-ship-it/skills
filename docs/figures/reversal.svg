@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178mm" height="94.34mm" viewBox="0 0 1000 530" font-family="Arial" font-size="17" fill="#192D40">
+  <title>Accuracy ranking reverses when tasks are pooled</title>
+  <desc>Constructed grouped counts for two retrieval systems. System A has 10 easy and 90 hard tasks, while system B has 90 easy and 10 hard tasks. A leads by 10 percentage points at each difficulty but trails by 14 percentage points overall.</desc>
+  <rect width="1000" height="530" fill="#FFFFFF"/>
+
+  <g id="task-mix">
+    <text x="24" y="34" font-size="22" font-weight="700">(a) Task composition</text>
+    <text x="975" y="33" text-anchor="end" font-size="16" fill="#526475">100 tasks per system</text>
+
+    <g id="difficulty-legend" font-size="16">
+      <rect x="385" y="19" width="20" height="15" rx="2" fill="#DCEAF3"/>
+      <text x="413" y="33">Easy</text>
+      <rect x="488" y="19" width="20" height="15" rx="2" fill="#536F85"/>
+      <text x="516" y="33">Hard</text>
+    </g>
+
+    <g id="system-a-composition">
+      <text x="24" y="88" font-size="18" font-weight="700" fill="#006B68">System A</text>
+      <rect x="145" y="60" width="83" height="42" fill="#DCEAF3"/>
+      <rect x="228" y="60" width="747" height="42" fill="#536F85"/>
+      <line x1="228" y1="60" x2="228" y2="102" stroke="#FFFFFF" stroke-width="2"/>
+      <text x="186.5" y="87" text-anchor="middle" font-size="18" font-weight="700">10</text>
+      <text x="601.5" y="87" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">90</text>
+    </g>
+
+    <g id="system-b-composition">
+      <text x="24" y="144" font-size="18" font-weight="700" fill="#A64617">System B</text>
+      <rect x="145" y="116" width="747" height="42" fill="#DCEAF3"/>
+      <rect x="892" y="116" width="83" height="42" fill="#536F85"/>
+      <line x1="892" y1="116" x2="892" y2="158" stroke="#FFFFFF" stroke-width="2"/>
+      <text x="518.5" y="143" text-anchor="middle" font-size="18" font-weight="700">90</text>
+      <text x="933.5" y="143" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">10</text>
+    </g>
+  </g>
+
+  <line x1="24" y1="183" x2="975" y2="183" stroke="#B9C7D1" stroke-width="1.3"/>
+
+  <g id="accuracy-comparison">
+    <text x="24" y="218" font-size="22" font-weight="700">(b) Accuracy by difficulty and overall</text>
+
+    <g id="column-headings" font-size="16" font-weight="700">
+      <text x="24" y="259">Tasks</text>
+      <circle cx="151" cy="253" r="6.5" fill="#006B68"/>
+      <text x="164" y="259" fill="#006B68">System A</text>
+      <path d="M 279 245 L 287 253 L 279 261 L 271 253 Z" fill="#A64617"/>
+      <text x="293" y="259" fill="#A64617">System B</text>
+      <text x="603" y="259" text-anchor="middle">Accuracy (%)</text>
+      <text x="920" y="259" text-anchor="middle">A − B</text>
+    </g>
+    <g font-size="15" fill="#526475">
+      <text x="190" y="281" text-anchor="middle">Correct / total</text>
+      <text x="319" y="281" text-anchor="middle">Correct / total</text>
+      <text x="920" y="281" text-anchor="middle">Percentage points</text>
+    </g>
+
+    <rect x="14" y="412" width="972" height="65" rx="3" fill="#EFF3F6"/>
+
+    <g id="accuracy-grid" stroke="#D3DDE4" stroke-width="1.2">
+      <line x1="405" y1="294" x2="405" y2="477"/>
+      <line x1="471" y1="294" x2="471" y2="477"/>
+      <line x1="537" y1="294" x2="537" y2="477"/>
+      <line x1="603" y1="294" x2="603" y2="477"/>
+      <line x1="669" y1="294" x2="669" y2="477"/>
+      <line x1="735" y1="294" x2="735" y2="477"/>
+      <line x1="801" y1="294" x2="801" y2="477"/>
+    </g>
+    <line x1="24" y1="294" x2="975" y2="294" stroke="#B9C7D1" stroke-width="1.2"/>
+    <line x1="24" y1="353" x2="975" y2="353" stroke="#E0E7EC" stroke-width="1"/>
+    <line x1="24" y1="412" x2="975" y2="412" stroke="#A8BAC7" stroke-width="1.5"/>
+
+    <g id="easy-accuracy">
+      <text x="24" y="330" font-size="18">Easy</text>
+      <text x="190" y="330" text-anchor="middle" font-size="18">9 / 10</text>
+      <text x="319" y="330" text-anchor="middle" font-size="18">72 / 90</text>
+      <line x1="669" y1="324" x2="735" y2="324" stroke="#8495A3" stroke-width="3"/>
+      <path d="M 669 314 L 679 324 L 669 334 L 659 324 Z" fill="#A64617" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="735" cy="324" r="8.5" fill="#006B68" stroke="#FFFFFF" stroke-width="1.5"/>
+      <text x="653" y="330" text-anchor="end" font-size="17" font-weight="700" fill="#A64617">80%</text>
+      <text x="751" y="330" font-size="17" font-weight="700" fill="#006B68">90%</text>
+      <text x="920" y="331" text-anchor="middle" font-size="21" font-weight="700" fill="#006B68">+10</text>
+    </g>
+
+    <g id="hard-accuracy">
+      <text x="24" y="389" font-size="18">Hard</text>
+      <text x="190" y="389" text-anchor="middle" font-size="18">54 / 90</text>
+      <text x="319" y="389" text-anchor="middle" font-size="18">5 / 10</text>
+      <line x1="471" y1="383" x2="537" y2="383" stroke="#8495A3" stroke-width="3"/>
+      <path d="M 471 373 L 481 383 L 471 393 L 461 383 Z" fill="#A64617" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="537" cy="383" r="8.5" fill="#006B68" stroke="#FFFFFF" stroke-width="1.5"/>
+      <text x="455" y="389" text-anchor="end" font-size="17" font-weight="700" fill="#A64617">50%</text>
+      <text x="553" y="389" font-size="17" font-weight="700" fill="#006B68">60%</text>
+      <text x="920" y="390" text-anchor="middle" font-size="21" font-weight="700" fill="#006B68">+10</text>
+    </g>
+
+    <g id="pooled-accuracy">
+      <text x="24" y="451" font-size="19" font-weight="700">Pooled</text>
+      <text x="190" y="451" text-anchor="middle" font-size="18" font-weight="700">63 / 100</text>
+      <text x="319" y="451" text-anchor="middle" font-size="18" font-weight="700">77 / 100</text>
+      <line x1="556.8" y1="445" x2="649.2" y2="445" stroke="#657B8D" stroke-width="3.5"/>
+      <circle cx="556.8" cy="445" r="9" fill="#006B68" stroke="#FFFFFF" stroke-width="1.5"/>
+      <path d="M 649.2 434.5 L 659.7 445 L 649.2 455.5 L 638.7 445 Z" fill="#A64617" stroke="#FFFFFF" stroke-width="1.5"/>
+      <text x="540.8" y="451" text-anchor="end" font-size="18" font-weight="700" fill="#006B68">63%</text>
+      <text x="665.2" y="451" font-size="18" font-weight="700" fill="#A64617">77%</text>
+      <text x="920" y="452" text-anchor="middle" font-size="22" font-weight="700" fill="#A64617">−14</text>
+    </g>
+
+    <g id="accuracy-axis" fill="#526475" font-size="16" text-anchor="middle">
+      <line x1="405" y1="477" x2="801" y2="477" stroke="#8495A3" stroke-width="1.3"/>
+      <g stroke="#8495A3" stroke-width="1.3">
+        <line x1="405" y1="477" x2="405" y2="484"/>
+        <line x1="471" y1="477" x2="471" y2="484"/>
+        <line x1="537" y1="477" x2="537" y2="484"/>
+        <line x1="603" y1="477" x2="603" y2="484"/>
+        <line x1="669" y1="477" x2="669" y2="484"/>
+        <line x1="735" y1="477" x2="735" y2="484"/>
+        <line x1="801" y1="477" x2="801" y2="484"/>
+      </g>
+      <text x="405" y="505">40</text>
+      <text x="471" y="505">50</text>
+      <text x="537" y="505">60</text>
+      <text x="603" y="505">70</text>
+      <text x="669" y="505">80</text>
+      <text x="735" y="505">90</text>
+      <text x="801" y="505">100</text>
+    </g>
+  </g>
+</svg>

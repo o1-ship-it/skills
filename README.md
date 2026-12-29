@@ -31,7 +31,7 @@
 
 ## 现有证据足够回答什么？
 
-[v0.6.1](CHANGELOG.md) · 研究规划已恢复到 v0.5.1，其余七个技能与 v0.6.0 一致。[同一批订单的四种判断](docs/research.md) · [v0.6.0 盲评记录](docs/calibration.md)
+[v0.7.0](CHANGELOG.md) · 论文核心图应当让读者直接看到贡献。试试“用 $academic-paper-writing 画出同一输入在哪一步产生不同结果，遮住正文检查图和图注”。[科研插图与盲评](docs/figures.md) · [其他科研示例](docs/research.md)
 
 用 `$research-planning` 判断阶段成果能否回答原问题。用 `$experiment-design` 核对历史结果与累计投入，再决定最小试验。遇到审稿追加要求，用 `$research-review` 判断缺少哪些证据会改变结论。三者可单独使用。[看一个有预算上限的例子](docs/research.md)
 
