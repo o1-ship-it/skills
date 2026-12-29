@@ -29,7 +29,7 @@ Clear requests can pass through unchanged. Drafting a message does not authorize
 
 ## What does the evidence support?
 
-[v0.7.0](CHANGELOG.md) · Try “Use $academic-paper-writing to illustrate where two methods diverge on the same input. Check the rendered figure and caption without the paper.” [Scientific figures and blind review](docs/figures.md) · [Research examples](docs/research.en.md)
+[v0.7.1](CHANGELOG.md) · Try “Use $academic-paper-writing to adapt this ablation slide for a single journal column. Preserve what the error bars mean.” [Figures by purpose and evaluation](docs/figures.md) · [Research examples](docs/research.en.md)
 
 Use `$research-planning` to check whether a milestone advances the original question, `$experiment-design` to compare prior runs and spending, or `$research-review` to decide which new evidence a claim requires. [See a worked budget decision](docs/research.en.md).
 

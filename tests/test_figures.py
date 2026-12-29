@@ -26,7 +26,7 @@ class Figures(unittest.TestCase):
                              [counts[s] for s in "+=-"])
 
     def test_public_examples_are_editable_and_self_contained(self):
-        for name in ["threshold", "reversal"]:
+        for name in ["threshold", "reversal", "scheduling"]:
             root = ET.parse(ROOT / f"docs/figures/{name}.svg").getroot()
             self.assertTrue(root.tag.endswith("}svg"))
             self.assertTrue(root.findtext("{*}desc"))

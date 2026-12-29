@@ -8,6 +8,18 @@
 
 > Use $academic-paper-writing to illustrate a mechanism. Hold the input and viewpoint constant. Show the decisive change and identify which parts are observed, derived or hypothetical. Inspect the exported image at its intended size.
 
+## 常规比较 · Routine comparison
+
+![Paired device timings with a 35 ms limit and 95% confidence intervals](figures/scheduling.svg)
+
+合成例子。组会稿把三个设备分成三张卡片，标题宣称新方案全面胜出。改成期刊单栏图后，六个均值共享时间轴，横线表示各均值的 95% 置信区间。虚线保留了部署条件。两种方案在 CPU 和 GPU 上均达标，在 Edge 上分别为 39 和 40 ms，均超出 35 ms。均值之差本身不能证明差异显著。
+
+Synthetic data. Each pair shares a scale. The horizontal bars show 95% confidence intervals for individual means. The dashed line marks the deployment limit. Both schedulers meet the limit on CPU and GPU. Both miss it on Edge. Removing the badges loses nothing. Removing the threshold makes the decision harder.
+
+用同一套标准看其他图。敏感性分析先看趋势，消融先比较变体与完整模型，机制图追踪一次具体操作。若要解释罕见的反转，保留能揭示原因的分组和分母。
+
+For a sweep, follow the trend. For an ablation, compare each variant with the full model. For a mechanism, trace one operation. A reversal may need extra structure to reveal the group weights.
+
 ## 边界和反例 · A counterexample
 
 ![Three collinear points with a gap increasing from r to 1.1r](figures/threshold.svg)
@@ -30,7 +42,17 @@ Constructed counts. A leads by ten percentage points within each difficulty leve
 
 Use data or geometry directly where precision matters. A generative tool can explore a scene or viewpoint when authorized. Keep critical annotations and connections independently verifiable. No image service, additional skill, palette, panel count or drawing package is required.
 
-## 验证 · Evaluation
+## v0.7.1 单栏检查 · Single-column checks
+
+同一组合成题分别画成 89 mm 单栏图。两位独立模型读者只看 PNG，第二位交换展示顺序。第一位看到的是新版消融与敏感性图微调间距和标记之前的校样，第二位看到最终稿。两位都从图中读出了消融差距、标准差含义、延迟次序反转的相邻采样点和最大最小增益。
+
+- 消融与敏感性图均有两位读者选新版。基线和关键点标注有助于比较。
+- 召回率图各获一票。新版容易比较增益，旧版方便查起止值。若任务需要精确查数，保留这些值。
+- 中文题面中的“排序”被分别译为 sorting 和 ranking。真实稿件需沿用作者术语。这里仅比较图形表达。
+
+Two model readers compared synthetic ablation, sensitivity and recall plots at single-column width. Both preferred the updated ablation and load plots. They split on recall, where the original showed more exact values. One reader saw early proofs of the first two updated plots. The other saw final proofs with presentation order reversed. This small check measures preferences for particular outputs. It cannot establish a general improvement in comprehension. The scheduling example above was drawn during the first revision.
+
+## v0.7.0 验证 · Evaluation
 
 [合成题与逐票记录 · Tasks and votes](../tests/figures.json)
 
@@ -53,9 +75,10 @@ The first four cases preceded the optional image-generation guidance. Two spatia
 
 ## 参考 · Design references
 
+- [Dropout, Fig. 9](https://jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf#page=17) uses matched axes for a parameter sweep. [Random Search, Fig. 1](https://www.jmlr.org/papers/volume13/bergstra12a/bergstra12a.pdf#page=4) uses projections to explain why sampling patterns matter. Both appeared in JMLR.
 - [Feature Pyramid Networks, Fig. 1](https://arxiv.org/pdf/1612.03144#page=1) and [U-Net, Fig. 1](https://arxiv.org/pdf/1505.04597#page=2) show how consistent geometry helps compare paths and scales.
 - [Deep Double Descent, Fig. 1](https://arxiv.org/pdf/1912.02292#page=1) and [Ten Simple Rules for Better Figures](https://doi.org/10.1371/journal.pcbi.1003833) informed the emphasis on revealing the phenomenon and reviewing the delivered figure.
 - [Scientific Visualization](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-visualization/SKILL.md), [Scientific Figure Design](https://github.com/qhy991/Scientific-Figure-Design/blob/main/SKILL.md) and [PaperBanana](https://github.com/dwzhu-pku/PaperBanana/blob/main/skill/SKILL.md) informed the evidence, layout and revision checks. The [community critic implementation](https://github.com/llmsresearch/paperbanana/blob/main/paperbanana/agents/critic.py) illustrates checking a rendered image against its source.
 - [OpenAI imagegen](https://github.com/openai/skills/blob/main/skills/.system/imagegen/SKILL.md), [paper-figure-archi](https://github.com/moonlarry/codex-paper-skills/blob/main/paper_skills/paper-figure-archi/SKILL.md) and [codex-paper-figure-skill](https://github.com/pengqianhan/codex-paper-figure-skill) informed the distinction between generated references and editable technical artwork.
 
-These links document design influences. Both SVGs are original synthetic examples. No third-party figure, prompt template, code or backend is bundled.
+These links document design influences. All three SVGs are original synthetic examples. No third-party figure, prompt template, code or backend is bundled.

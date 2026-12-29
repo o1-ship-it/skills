@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.1
+
+- Academic Paper Writing now tailors figures to the reading task. Keep routine comparisons easy to read, make unusual findings visible and preserve explanatory detail in mechanism diagrams.
+- 仅调整论文插图指南与入口验收语。常规数据图按比较需要取舍元素，保留必要的尺度、基线和不确定性。其余七个技能与安装方式不变。见[示例](docs/figures.md)。
+
 ## 0.7.0
 
 - Academic Paper Writing now considers the visual explanation of a contribution during manuscript planning. An optional [figure guide](skills/academic-paper-writing/references/figures.md) covers design, evidence, editable production and inspection of rendered results.
