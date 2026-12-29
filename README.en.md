@@ -29,7 +29,7 @@ Clear requests can pass through unchanged. Drafting a message does not authorize
 
 ## What does the evidence support?
 
-[v0.6.0](CHANGELOG.md) · Match evidence to the decision at hand. State the gain, the cost and where the result holds. [One dataset, four decisions](docs/research.en.md) · [Blinded comparisons](docs/calibration.md)
+[v0.6.1](CHANGELOG.md) restores Research Planning from v0.5.1. The other seven skills retain their v0.6.0 contents. [One dataset, four decisions](docs/research.en.md) · [v0.6.0 blinded comparisons](docs/calibration.md)
 
 Use `$research-planning` to check whether a milestone advances the original question, `$experiment-design` to compare prior runs and spending, or `$research-review` to decide which new evidence a claim requires. [See a worked budget decision](docs/research.en.md).
 

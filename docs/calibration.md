@@ -1,5 +1,8 @@
 # Evidence and scope · 证据与范围
 
+> 这里记录 v0.6.0 的评测。v0.6.1 已将研究规划恢复到 v0.5.1。
+> These results describe v0.6.0. The v0.6.1 release restores Research Planning from v0.5.1.
+
 [中文示例](research.md) · [Worked example](research.en.md) · [Synthetic tasks and votes](../tests/calibration.json)
 
 ## 如何读结果

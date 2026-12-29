@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.1
+
+- Restore the full `research-planning` directory from v0.5.1 in the standalone package, collection and Research Toolkit plugin. The other seven skills are unchanged from v0.6.0.
+- 单独将 `research-planning` 完整恢复到 v0.5.1，单项包、合集和研究插件均已同步。其他七个技能保持 v0.6.0 内容。
+
 ## 0.6.0
 
 - Paper writing connects a finding to its practical cost and keeps essential reasoning in the main text. Reader edits preserve the full supported result and remove repeated qualifications.
