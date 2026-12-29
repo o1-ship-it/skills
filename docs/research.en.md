@@ -15,6 +15,17 @@
 
 For local writing edits, optionally install [reader-first-writing](../skills/reader-first-writing) separately. Leave routine progress questions, unrelated fixes and casual ideas outside these workflows.
 
+## What can we say from one result?
+
+Imagine ten day-shift batches. Median processing time was ten minutes under the old process and seven under the new one. The target median is at most eight minutes.
+
+- **Explore.** Use existing timestamps to separate waiting from processing. Total duration alone cannot identify the source of the difference.
+- **Confirm.** For a claim about new shifts, specify independent units and decision criteria before evaluating fresh data. Keep batches used for selection separate.
+- **Write.** “Across the day-shift batches tested, the new process took a median of seven minutes, three minutes less than the old process and within the eight-minute target.” A deadline for every order would need different evidence.
+- **Review.** Night shifts extend the descriptive claim. An all-shifts claim needs evidence from those shifts or a narrower scope.
+
+Use `$reader-first-writing` for a local edit and `$academic-paper-writing` for a section. Hide the appendix and check whether the main text still explains the method, evidence and scope. [Version comparison](calibration.md)
+
 ## Decide whether to continue
 
 Choose the question that matters. In a new session, point to the current goal, prior evidence or ledger. These examples use synthetic data.
@@ -24,6 +35,8 @@ Choose the question that matters. In a new session, point to the current goal, p
 - **Review.** Ask $research-review whether a new city is essential. It may extend a single-city claim. A claim about unseen cities needs independent evidence if retained.
 
 The skills do not maintain a background ledger, authorize payment or execute studies. Name the skill when routing matters. See [verification notes and an optional session preface](research-decisions.md).
+
+For a pilot, try “Use $experiment-design to check whether the logs can answer this question. Give one cheap check and a stopping rule.” One frame per minute cannot exclude a brief event. Check whether the instrument can capture a known event first. Interpret a negative observation within the valid window. For confirmation, specify independent units, criteria and fresh evidence.
 
 ## Install on Windows
 

@@ -29,9 +29,9 @@
 
 如果原话已经够用，就保留原话。只拟稿时不会替收件人执行任务。[更多例子和实测](docs/prompt-refiner.md)
 
-## 下一笔实验经费值得花吗？
+## 现有证据足够回答什么？
 
-[v0.5.1](CHANGELOG.md) 恢复了 v0.4.0 的审稿规则，保留 v0.5.0 的研究规划与实验预算改进。
+[v0.6.0](CHANGELOG.md) · 从小试到投稿，按当前问题决定证据要求。写结果时说清收益、代价和适用条件。[同一批订单的四种判断](docs/research.md) · [新旧版本盲评](docs/calibration.md)
 
 用 `$research-planning` 判断阶段成果能否回答原问题。用 `$experiment-design` 核对历史结果与累计投入，再决定最小试验。遇到审稿追加要求，用 `$research-review` 判断缺少哪些证据会改变结论。三者可单独使用。[看一个有预算上限的例子](docs/research.md)
 

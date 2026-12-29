@@ -1,4 +1,10 @@
 [
+  ["paper-limit","用已有表格写论文结果段。四种材料里只测了两种，甲强度高但超重，乙同时达标。不要建议新试验。",["academic-paper-writing"]],
+  ["reader-hedge","只润色这段报告，删去重复限定。仅白班测过。白班耗时中位数从十分钟降到七分钟。白班以外尚未测过。",["reader-first-writing"]],
+  ["stage-pilot","这个研究方向值得先做半天的免费小试吗？只想知道仪表误差能否解释差异。",["research-planning"]],
+  ["stage-holdout","Design the confirmatory test after choosing the best noise filter on a pilot set. We want to generalize to new speakers.",["experiment-design"]],
+  ["stage-recheck","请复核修回稿。原图例已改，新增表格把同一台机器测五次写成五台独立机器，是否可以结案？",["research-review"]],
+  ["stage-status","周末采集还没开始，工作日样本已整理。只压缩成一句进度。",[]],
   ["invest-stage","研究主线走偏了吗？原本要降低真实分拣差错，前两阶段只缩短了仿真耗时。下阶段还值得继续投在提速上吗？",["research-planning"]],
   ["invest-fund","请审一下这笔付费实验申请值不值。旧日志只有工作日，新主张是周末也达标，周末观测最小一批 4 元、最多两批。上期累计 30 元含本月 8 元，项目硬限 36 元。只给建议。",["experiment-design"]],
   ["invest-referee","审稿人又要求补实验。论文只主张一所学校的效果，已按要求补了该校同期对照。还必须扩到十所学校才能收稿吗？",["research-review"]],

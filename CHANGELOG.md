@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0
+
+- Paper writing connects a finding to its practical cost and keeps essential reasoning in the main text. Reader edits preserve the full supported result and remove repeated qualifications.
+- Planning separates reversible exploration from formal investment. Review checks what still holds and when new evidence could change the decision. Experiment Design retains the v0.5.1 runtime after [blinded comparisons](docs/calibration.md).
+- 论文写作突出真实收益和代价，正文保留关键推理。局部润色只限定证据不足的部分。规划区分小试和正式投入，审稿区分仍成立的发现与必须补证的推断。实验设计沿用原规则，补充[分阶段示例](docs/research.md)。
+- Eight standalone skills and four research plugin members. Discovery descriptions and installation paths are unchanged.
+
 ## 0.5.1
 
 - Restore the entire `research-review` directory from v0.4.0, including its discovery description and review closure guidance. Research Planning and Experiment Design retain the v0.5.0 changes. No other skill content changed.

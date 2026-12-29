@@ -16,7 +16,7 @@ Read as someone who has the document but has never met its author. Identify the 
 
 ## Locate the missing step
 
-Read the opening without the rest of the draft. Can this reader identify the object, the problem and why it matters? In an expert abstract a precise unresolved question can do that work. In a course report a concrete situation may help. Skip an anecdote if it delays the question.
+Read the opening on its own. Lead with the specific problem or finding the reader needs. A supplied example can clarify an unfamiliar idea. Skip generic definitions and invented scenes.
 
 At a difficult transition, articulate what the reader knows at that point and what the next sentence assumes. Name the smallest missing link. For example, “We next measured memory use” needs a reason why memory use distinguishes the competing explanations. Adding “therefore” leaves that reason missing.
 
@@ -28,7 +28,7 @@ Choose a repair that fits the evidence.
 | “Why this method or control?” | State what ambiguity the comparison can resolve, using information already in the work. |
 | “Did the question just change?” | Align the outcome, population and comparison. If a proxy replaces the target, say what it measures and where the inference stops. |
 | “How do we know?” | Point to the observation, citation, assumption or prior result. If that support is missing, flag the gap. |
-| “What follows from this?” | State the narrow implication and its conditions. Keep a proposed explanation separate from what was observed. |
+| “What follows from this?” | Give the full supported answer. Check each step from capability to use to outcome. Qualify only the uncertain step. |
 
 If the missing material exists elsewhere, move or refer to it. If it is a short inference from stated premises, make it explicit. If it requires new evidence, preserve the uncertainty and ask a focused question or add an editorial note outside the manuscript. Never invent a rationale, test, source or result to smooth out a paragraph.
 
@@ -37,7 +37,7 @@ If the missing material exists elsewhere, move or refer to it. If it is a short 
 1. Repair the earliest break first. A clearer opening can eliminate explanations later. Keep a running example only while it fits the actual method and data.
 2. Give each paragraph a job. Let its last concrete idea motivate the next step. If the order causes the gap, move the explanation before adding a transition. Preserve a required template.
 3. Name who did what and under what conditions. Keep terms stable. Let familiar terms stand for experts. Define unfamiliar terms at first use by explaining what they do in this argument.
-4. Remove repeated setup and empty emphasis. Keep qualifiers that affect truth. Leave clear passages alone. Preserve equations, code, table labels, references and citation placement when moving text.
+4. Put the result where the reader needs it. Test each hedge by deleting it. If the claim becomes false or broader, attach the condition to the finding. Otherwise cut the repetition. Retain scope in standalone summaries. Preserve equations, code, labels, references and citations. Leave clear prose alone.
 5. Read the revised passage with its neighbors. Check that a first-time reader can follow it and that the ending answers the opening question at the strength the evidence permits.
 
 ## Return the requested work
